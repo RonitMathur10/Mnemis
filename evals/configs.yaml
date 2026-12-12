@@ -1,0 +1,39 @@
+# Recall configurations for the fact-recall eval (fields map 1:1 to mnemis.memory.types.RecallConfig).
+# Kept to 3 steps to stay within budget; each step adds on top of the previous one.
+
+baseline:            # naive RAG over raw transcripts: no fact extraction, no recency, top-3
+  use_episodic: true
+  episodic_k: 3
+  episodic_text: transcript
+  use_decay: false
+  include_market_events: false
+  use_semantic: false
+  use_procedural: false
+
++memory:             # + semantic facts (current versions only) + recency decay on episodes
+  use_episodic: true
+  episodic_k: 3
+  episodic_text: transcript
+  use_decay: true
+  include_market_events: false
+  use_semantic: true
+  semantic_k: 10
+  active_only: true
+  use_procedural: false
+
+tuned:               # + Voyage rerank over facts+events, graph expansion, profile snapshot.
+  use_episodic: true # Updated with the --sweep winner (episodic_text: transcript), 2026-11-12.
+  episodic_k: 5
+  episodic_text: transcript
+  use_decay: true
+  include_market_events: false
+  use_semantic: true
+  semantic_k: 15
+  active_only: true
+  include_profile_snapshot: true
+  use_rerank: true
+  rerank_candidates: 30
+  rerank_top_n: 15
+  use_graph: true
+  graph_depth: 1
+  use_procedural: false

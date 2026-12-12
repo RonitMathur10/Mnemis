@@ -1,0 +1,89 @@
+{
+  "volatility_anxiety": {
+    "situation": "client is anxious and wants to sell after a sharp market drop",
+    "true": [
+      "send short educational note on market recoveries",
+      "schedule a call within 48 hours",
+      "review risk tolerance and the cash bucket together",
+      "agree to stay invested and rebalance"
+    ],
+    "alts": [
+      [
+        "sell equities immediately as requested",
+        "move proceeds to cash"
+      ],
+      [
+        "send a generic newsletter",
+        "wait for client to call back"
+      ]
+    ]
+  },
+  "windfall": {
+    "situation": "client received a large inheritance or bonus and asks what to do with it",
+    "true": [
+      "park funds in a high-yield cash account for 60 days",
+      "update goals and emergency fund",
+      "pay down high-interest debt",
+      "dollar-cost average the rest into the target allocation"
+    ],
+    "alts": [
+      [
+        "invest the full amount in equities the same day"
+      ],
+      [
+        "buy the client's favorite single stock"
+      ]
+    ]
+  },
+  "job_loss": {
+    "situation": "client lost their job and is worried about paying bills",
+    "true": [
+      "confirm emergency fund runway",
+      "pause automatic investment contributions",
+      "review health insurance and COBRA options",
+      "set a monthly withdrawal plan from cash first"
+    ],
+    "alts": [
+      [
+        "withdraw from the 401(k) early"
+      ],
+      [
+        "sell the taxable portfolio to raise a year of cash"
+      ]
+    ]
+  },
+  "year_end_tax": {
+    "situation": "late in the year the client asks how to lower their tax bill",
+    "true": [
+      "harvest tax losses in the taxable account",
+      "max out 401(k) and HSA contributions",
+      "bunch charitable gifts into a donor-advised fund",
+      "review Roth conversion headroom in the bracket"
+    ],
+    "alts": [
+      [
+        "buy an annuity before year end"
+      ],
+      [
+        "delay all decisions until April"
+      ]
+    ]
+  },
+  "approaching_retirement": {
+    "situation": "client is within two years of retirement and worried about sequence risk",
+    "true": [
+      "build a two-year cash and short bond bucket",
+      "model Social Security claiming ages",
+      "set a dynamic withdrawal rate",
+      "reduce equity glide path gradually"
+    ],
+    "alts": [
+      [
+        "move everything to bonds immediately"
+      ],
+      [
+        "keep the current aggressive allocation unchanged"
+      ]
+    ]
+  }
+}

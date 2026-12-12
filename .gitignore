@@ -1,0 +1,41 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local caches, spend ledger, logs
+.cache/
+*.log
+
+# Generated data and eval outputs (reproducible from the scripts)
+data/generated/**/*.jsonl
+!data/generated/.gitkeep
+evals/reports/*.md
+evals/reports/*.json
+
+# Personal notes and interview prep (not part of the project)
+_interview_prep/
+*interview*/
+*interview*.md
+_notes/
+_scratch/
+notes/
+
+# Editor / OS / assistant config
+.DS_Store
+.vscode/
+.idea/
+.claude/
+CLAUDE.md

@@ -1,0 +1,19 @@
+# Local MongoDB with Atlas Vector Search ($vectorSearch) support.
+services:
+  mongodb:
+    image: mongodb/mongodb-atlas-local:8.0
+    container_name: mnemis-mongo
+    hostname: mnemis-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mnemis-data:/data/db
+      - mnemis-config:/data/configdb
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+volumes:
+  mnemis-data:
+  mnemis-config:
